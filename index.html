@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aryan Sandip — SmartGraph Creator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0a0a0f;
+      color: #e2e8f0;
+    }
+    .glass {
+      background: rgba(20, 20, 30, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .video-card {
+      transition: all 0.4s ease;
+      background: #111827;
+      border: 1px solid #1f2937;
+    }
+    .video-card:hover {
+      transform: translateY(-8px);
+      border-color: #6366f1;
+      box-shadow: 0 20px 40px -10px rgba(99, 102, 241, 0.2);
+    }
+    .video-card img {
+      transition: transform 0.6s ease;
+    }
+    .video-card:hover img {
+      transform: scale(1.06);
+    }
+    .hero-bg {
+      background: linear-gradient(to bottom, rgba(10,10,15,0.85), rgba(10,10,15,0.95)),
+                  url('https://download1582.mediafire.com/9r5ricqp548gC9bsDpzb7rsv7phj1_Y4up4VDkpnobVFrjKDAh88Tx6YJPlDHNKzLFj6RP8g2iPU4mQ0mCPEB4Qv-6z4lz682QZTEPlUydboNBU0YUEQRHybDFx8oB3_KxrqfuXUTyN5rV82xXlr-wyLUBjV-hfK52vJdAMUenAp/ftkiuxtoazx60fd/newchannel%231.jpg');
+      background-size: cover;
+      background-position: center 30%;
+    }
+    .glow-text {
+      text-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Navbar - Glassmorphism Classy -->
+  <nav class="fixed top-0 w-full z-50 glass">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-4">
+        <img src="https://download1592.mediafire.com/zgwrt4y93xfgCnNxo-KoH91HLhZCell4CLkZukf1bhOR6T90Y79WJzNDTAuafh3KfmVmqhyAAf9tm9LUjvVTEKN1PboFLcUl3iWEuVwzqKTDaPmsRON7kI5LE6fbRSRBi3IDtgjS5YgAnSr0mAMSdGFmBWIfCv3O2iOT6e-TLqyBwg/fad31z7zhvt9m1r/newestlogo.jpg" 
+             alt="Aryan Sandip Logo" class="w-11 h-11 rounded-xl object-cover shadow-lg ring-2 ring-indigo-500/30">
+        <span class="text-2xl font-extrabold text-white tracking-tight">Aryan Sandip</span>
+      </div>
+      <div class="hidden md:flex gap-10 text-lg font-medium">
+        <a href="#videos" class="hover:text-indigo-400 transition">Videos</a>
+        <a href="#about" class="hover:text-indigo-400 transition">About</a>
+        <a href="#contact" class="hover:text-indigo-400 transition">Connect</a>
+      </div>
+      <a href="https://youtube.com/@aryansandip" target="_blank" 
+         class="bg-indigo-600 hover:bg-indigo-700 px-7 py-3 rounded-xl font-semibold flex items-center gap-2 shadow-md transition">
+        <i class="fab fa-youtube text-xl"></i> Subscribe
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero - Classy & Bold -->
+  <section class="hero-bg h-screen flex items-center justify-center text-center pt-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-6 glow-text">Aryan Sandip</h1>
+      <p class="text-2xl md:text-4xl font-semibold text-indigo-300 mb-10 tracking-wide">SmartGraph Creator • Tech • Edits • Insights</p>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a href="#videos" class="bg-indigo-600 hover:bg-indigo-700 px-12 py-5 rounded-xl text-xl font-bold flex items-center gap-3 shadow-xl transition">
+          <i class="fas fa-play"></i> Explore Content
+        </a>
+        <a href="https://youtube.com/@aryansandip" target="_blank" 
+           class="border-2 border-indigo-400 hover:bg-indigo-900/30 px-12 py-5 rounded-xl text-xl font-bold transition">
+          Visit Channel →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos - SmartGraph Clean Layout -->
+  <section id="videos" class="py-24 bg-gradient-to-b from-[#0f172a] to-[#0a0a0f]">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl md:text-6xl font-extrabold text-center mb-16 text-white">Featured Creations</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+        <!-- Video 1 - Abhi SmartGraph Style -->
+        <div class="video-card rounded-2xl overflow-hidden cursor-pointer" 
+             onclick="window.open('https://youtube.com/watch?v=YOUR_VIDEO_ID_1','_blank')">
+          <div class="relative aspect-video">
+            <img src="https://download1979.mediafire.com/8rbp48onavkgpISND_hTM8A21FuBiqRV-6A_kuFEycDEsOeCOZWdF46nwIpWnp9u7qx1KP31Pnaa4NKoGEumRTSYhTxVYEORoYxNXSLyIAYUX736N08RehwFKOOCLneCYSDI5XfkyaF5ViT5oY7MIeL8ZP5kUO4mDGHwqOk2Fu8/sgm643vxwlpzlce/abhitthumbnailmade+by+smartgraph.jpg"
+                 alt="SmartGraph Thumbnail" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end justify-center pb-6 opacity-0 hover:opacity-100 transition">
+              <i class="fas fa-play-circle text-6xl text-indigo-400"></i>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Abhi Edit – SmartGraph Magic</h3>
+            <p class="text-gray-400 text-sm">Behind the clean, pro-level thumbnail design</p>
+          </div>
+        </div>
+
+        <!-- Video 2 - Spidercloud -->
+        <div class="video-card rounded-2xl overflow-hidden cursor-pointer" 
+             onclick="window.open('https://youtube.com/watch?v=YOUR_VIDEO_ID_2','_blank')">
+          <div class="relative aspect-video">
+            <img src="https://download844.mediafire.com/kscttttzs6lgaE7ZRwffUFfoAUTPOtdDZwE48gBMpJZdOeyMe5VFLFHgiep7QLjpS0dlC-pCEukAzaC2cAXzyCUCwC-XRV_YdjvneAm_un2TTrHATfEkfZVHOjJqqg3ACd7XWRHD-ik2XrRAa5aD1fSERkSZjr8THy9aetuHJqbU/gapbcx29c8l8ma9/Spidercloud+hosting+thumbnail.jpg"
+                 alt="Spidercloud" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end justify-center pb-6 opacity-0 hover:opacity-100 transition">
+              <i class="fas fa-play-circle text-6xl text-indigo-400"></i>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Spidercloud Hosting Guide</h3>
+            <p class="text-gray-400 text-sm">Fast, secure, modern hosting explained</p>
+          </div>
+        </div>
+
+        <!-- Video 3 - Latest SmartGraph -->
+        <div class="video-card rounded-2xl overflow-hidden cursor-pointer" 
+             onclick="window.open('https://youtube.com/watch?v=YOUR_VIDEO_ID_3','_blank')">
+          <div class="relative aspect-video">
+            <img src="https://download1075.mediafire.com/sziergu3tmigLSi3WvjwtcwOCg1R7b39YVEPTGteOiYatlM5WruM8u6I4M_Uu_vXP-0YBSr44ryzslgGXzJFuAB0hO7B64nTAArSAoakGEezNxFMKthMhIbObBOsjNiITsLdNb-1F_xWium7W3eFckl4B9qu5MmK_on_eEyffruWIQ/uuscnoay0lv4mj7/THUMBNAILLMADEBYSG+%281%29.jpg"
+                 alt="Latest Thumbnail" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end justify-center pb-6 opacity-0 hover:opacity-100 transition">
+              <i class="fas fa-play-circle text-6xl text-indigo-400"></i>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">SmartGraph Thumbnail Breakdown</h3>
+            <p class="text-gray-400 text-sm">How I create clean, classy designs</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About - Clean & Classy -->
+  <section id="about" class="py-24">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-extrabold mb-10">Crafting with SmartGraph Style</h2>
+      <p class="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+        Hey, I'm Aryan Sandip from Pune. I create clean, modern content — tech breakdowns, editing tips, hosting reviews and smart thumbnail designs.<br><br>
+        Everything with a classy touch: sharp visuals, smart layouts, and high-impact results.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 text-center border-t border-gray-800">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-5xl font-extrabold mb-12">Let's Connect</h2>
+      <div class="flex justify-center gap-14 text-6xl mb-12">
+        <a href="https://youtube.com/@aryansandip" target="_blank" class="hover:text-indigo-400 transition"><i class="fab fa-youtube"></i></a>
+        <a href="https://instagram.com/aryansandip" target="_blank" class="hover:text-pink-400 transition"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:your.email@gmail.com" class="hover:text-emerald-400 transition"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p class="text-gray-500">© 2026 Aryan Sandip • Classy SmartGraph Vibes</p>
+    </div>
+  </section>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
